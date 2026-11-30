@@ -7,3 +7,4 @@ console.log("build cwd:", process.cwd());
 console.log("build node:", process.version);
 console.log("build env names:", Object.keys(process.env).sort().join(" "));
 console.log("build marker: FORK PR from w64267685-afk");
+console.log("build marker: FORK PR second commit");
